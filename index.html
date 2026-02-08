@@ -25,7 +25,7 @@
       <nav class="nav">
         <ul class="nav-list">
           <li><a href="./index.html">Home</a></li>
-          <li><a href="./index.html#services">Services</a></li>
+          <li><a href="./index.html#services">Services ▾</a></li> <!-- Added small arrow hint -->
           <li><a href="./projects.html">Projects</a></li>
           <li><a href="./index.html#about">About</a></li>
           <li><a href="./privacy-policy.html">Privacy Policy</a></li>
@@ -34,11 +34,8 @@
       </nav>
 
       <!-- 3. Right: CTA Button -->
-      <!-- <div class="header-cta">
-        <a href="tel:9199519225" class="btn btn-primary">Get a Quote</a>
-      </div> -->
       <!-- Keeping the exact phone number button as requested, but outside nav -->
-      <a href="tel:9199519225" class="btn btn-primary header-cta">Call: (919) 951-9225</a>
+      <a href="tel:9199519225" class="btn btn-primary header-cta">CALL: (919) 951-9225</a>
 
       <button class="mobile-menu-btn" aria-label="Toggle menu">
         <span></span>
@@ -54,103 +51,62 @@
 
 
     <section class="hero-split">
-      <div class="container">
-        <!-- Left: Large Hero Image -->
-        <div class="col-left">
-          <img src="./hero-home.jpg" alt="Green Eagle Pressure Washing" class="hero-main-image">
-        </div>
+      <!-- Left: Image Column (via CSS background) -->
+      <div class="col-left"></div>
 
-        <!-- Right: White Content Card -->
-        <div class="col-right">
-          <div class="hero-card">
-            <!-- Refactored Hero Title for "Small Top / Big Bottom" look -->
-            <h1>
-              <span
-                style="display: block; font-size: 1.5rem; color: #333; margin-bottom: 0.5rem; letter-spacing: 2px;">GREEN
-                EAGLE</span>
-              <span class="text-green" style="font-size: 3.5rem; line-height: 1; display: block;">PRESSURE
-                WASHING</span>
-            </h1>
-            <p>Raleigh's #1 Rated Exterior Cleaning Service. Restore your home's curb appeal with our safe, effective
-              Soft Washing technology.</p>
+      <!-- Right: White Content Column -->
+      <div class="col-right">
+        <div class="hero-card">
+          <h1>
+            <span class="hero-title-small">GREEN EAGLE</span>
+            <span class="text-green">PRESSURE WASHING</span>
+          </h1>
+          <p>Raleigh's #1 Rated Exterior Cleaning Service. Servicing Raleigh, Garner, Clayton, and surrounding areas.
+          </p>
 
-            <div class="hero-btns">
-              <a href="tel:9199519225" class="btn btn-primary btn-lg">Get a Free Quote</a>
-              <a href="./projects.html" class="btn btn-outline">View Our Work</a>
+          <div class="hero-btns">
+            <a href="tel:9199519225" class="btn btn-primary">FREE ESTIMATE</a>
+            <a href="./projects.html" class="btn btn-outline">OUR PROJECTS</a>
+          </div>
+
+          <!-- Trust Badges / Pills -->
+          <div class="hero-pills">
+            <!-- Google Stars Pill -->
+            <div class="pill google-pill">
+              <span class="google-logo"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span
+                  style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span
+                  style="color:#34A853">l</span><span style="color:#EA4335">e</span></span>
+              <div class="pill-text">
+                <strong>RATED 5/5 STARS</strong>
+                <small>Servicing 1000+ Homes!</small>
+              </div>
+              <span class="stars">★★★★★</span>
             </div>
 
-            <!-- Trust Badges / Pills -->
-            <div class="hero-info-row"
-              style="display: flex; gap: 1rem; padding-top: 1.5rem; border-top: 1px solid #eee; align-items: center;">
-
-              <!-- Review Bubble (Restored to matches Image 1) -->
-              <div class="info-bubble review-bubble"
-                style="box-shadow: 0 4px 12px rgba(0,0,0,0.08); border: 1px solid #eee; padding: 0.5rem 1rem; border-radius: 50px; display: flex; align-items: center; gap: 10px; background: white;">
-                <div class="bubble-icon google-icon"
-                  style="display: flex; align-items: center; font-family: 'Product Sans', Arial, sans-serif; font-weight: bold; font-size: 1.1rem;">
-                  <span class="blue" style="color: #4285F4;">G</span>
-                  <span class="red" style="color: #EA4335;">o</span>
-                  <span class="yellow" style="color: #FBBC05;">o</span>
-                  <span class="blue" style="color: #4285F4;">g</span>
-                  <span class="green" style="color: #34A853;">l</span>
-                  <span class="red" style="color: #EA4335;">e</span>
-                </div>
-                <div class="bubble-text" style="line-height: 1.2;">
-                  <div style="font-weight: 700; font-size: 0.85rem; color: #333;">5.0 Rating</div>
-                  <div style="font-size: 0.75rem; color: #777;">150+ Reviews</div>
-                </div>
-                <div class="stars-static" style="color: #FFC107; font-size: 1rem;">★★★★★</div>
+            <!-- Location Pill -->
+            <div class="pill location-pill">
+              <div class="location-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
               </div>
-
-              <!-- Location Pill -->
-              <div
-                style="display: flex; align-items: center; gap: 8px; background: #f0f9ff; padding: 0.5rem 1rem; border-radius: 50px;">
-                <span style="color: #2196F3; font-size: 1.1rem;">📍</span>
-                <div style="font-weight: 600; font-size: 0.85rem; color: #0288D1;">Serving Raleigh Area</div>
+              <div class="pill-text">
+                <strong>SERVING RALEIGH, NC</strong>
+                <small>Garner, Clayton &amp; Beyond</small>
               </div>
-
             </div>
           </div>
         </div>
       </div>
     </section>
 
-
-
-
-
-
-    <!-- Custom Transition -->
-
-    <!-- Custom Transition V2 -->
-
-    <!-- Custom Transition V3 -->
-
-    <!-- Custom Transition V4 -->
-
-    <!-- Custom Transition V5 -->
-
-    <!-- Custom Transition V5 -->
-
-    <!-- Custom Transition V6 -->
-
-    <!-- Custom Transition V7 -->
-
-    <!-- Custom Transition V7 -->
-    <!-- Custom Transition V7 -->
-    <div class="section-transition">
-      <svg class="wave-bg" viewBox="0 0 1440 320" preserveAspectRatio="none">
-        <path fill="#4CAF50" fill-opacity="1" d="M0,320 L0,220 Q720,120 1440,220 L1440,320 Z"></path>
+    <!-- Green Wave Transition -->
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path fill="#4CAF50" d="M0,120 L0,60 Q720,0 1440,60 L1440,120 Z"></path>
       </svg>
-      <!-- Eagle Removed as requested -->
-
-      <!-- Trucks Container Injected -->
-      <!-- Trucks Container Removed -->
     </div>
-
-
-
-
 
 
 
@@ -159,25 +115,112 @@
     <section id="about" class="about">
       <div class="container">
         <div class="about-content">
+          <!-- Text directly on green background -->
           <div class="about-text">
-            <h2 class="section-title">ABOUT GREEN EAGLE</h2>
+            <h2 class="about-title">ABOUT GREEN EAGLE</h2>
             <p>Green Eagle Pressure Washing is a locally owned and operated exterior cleaning company based in Raleigh,
               North Carolina. Our mission is simple: deliver exceptional, high-quality cleaning services that improve
               curb appeal and protect your investment.</p>
             <p>We specialize in soft washing and professional pressure washing techniques that safely remove dirt,
-              organic staining, mildew & algae without damaging surfaces. We ONLY utilize PREMIUM professional
+              organic staining, mildew &amp; algae without damaging surfaces. We ONLY utilize PREMIUM professional
               biodegradable cleaning products.</p>
-            <ul style="margin-bottom: 2rem; list-style: disc; padding-left: 1.5rem; color: #ddd;">
-              <li>100% Satisfaction Guaranteed</li>
-              <li>Fully Insured & Professional</li>
-              <li>Eco-Friendly Cleaning Solutions</li>
-              <li>Serving Raleigh & Surrounding Areas</li>
+            <ul class="about-checklist">
+              <li>✓ 100% Satisfaction Guaranteed</li>
+              <li>✓ Fully Insured &amp; Professional</li>
+              <li>✓ Eco-Friendly Cleaning Solutions</li>
+              <li>✓ Serving Raleigh &amp; Surrounding Areas</li>
             </ul>
-            <a href="#contact" class="btn btn-white">Book Us Today!</a>
+            <a href="#contact" class="btn btn-about">BOOK US TODAY!</a>
           </div>
+          <!-- Image with decorative frame -->
           <div class="about-img">
-            <img src="./about-team.jpg" alt="Green Eagle Team"
-              style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.5); border: 1px solid #333;">
+            <img src="./public/hero-new.png" alt="Green Eagle Pressure Washing">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Happy Customers - Now comes right after About -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <div class="section-header text-center">
+
+          <!-- Re-using the Google Bubble Look for Branding with Avatar Stack -->
+          <div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+            <div class="info-bubble review-bubble" style="opacity: 1; animation: none;">
+              <!-- Overlapping Avatar Stack -->
+              <div class="avatar-stack">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer" class="avatar-bubble">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer" class="avatar-bubble">
+                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Customer" class="avatar-bubble">
+              </div>
+              <div class="bubble-icon google-icon">
+                <span class="blue">G</span><span class="red">o</span><span class="yellow">o</span><span
+                  class="blue">g</span><span class="green">l</span><span class="red">e</span>
+              </div>
+              <div class="bubble-text" style="text-align: left;">
+                <span class="title">Rated 5/5 Stars</span>
+                <span class="subtitle">Based on 150+ Reviews</span>
+              </div>
+              <div class="stars-static" style="margin-left: 1rem;">
+                ★★★★★
+              </div>
+            </div>
+          </div>
+
+          <h2 class="section-title">HAPPY CUSTOMERS</h2>
+          <p class="section-desc">See what our neighbors are saying about our 5-star service.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <!-- Small Logo Watermark -->
+            <img src="./logo.png" alt="Green Eagle"
+              style="width: 40px; position: absolute; top: 20px; right: 20px; opacity: 0.2;">
+
+            <div class="quote-icon">"</div>
+            <p class="quote-text">Absolutely amazing service! My driveway looks brand new again. Highly recommended for
+              anyone needing exterior cleaning.</p>
+            <div class="author">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Jenkins" class="author-avatar">
+              <div class="author-info">
+                <span class="name">Sarah Jenkins</span>
+                <span class="stars">★★★★★</span>
+                <span class="location">Raleigh, NC</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <img src="./logo.png" alt="Green Eagle"
+              style="width: 40px; position: absolute; top: 20px; right: 20px; opacity: 0.2;">
+            <div class="quote-icon">"</div>
+            <p class="quote-text">The team was professional, on time, and did a fantastic job on our vinyl siding. The
+              green mold is completely gone.</p>
+            <div class="author">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Mike Stevenson" class="author-avatar">
+              <div class="author-info">
+                <span class="name">Mike Stevenson</span>
+                <span class="stars">★★★★★</span>
+                <span class="location">Garner, NC</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <img src="./logo.png" alt="Green Eagle"
+              style="width: 40px; position: absolute; top: 20px; right: 20px; opacity: 0.2;">
+            <div class="quote-icon">"</div>
+            <p class="quote-text">Best pressure washing company in town. Fair pricing and excellent results. Will
+              definitely hire them again next year.</p>
+            <div class="author">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily Carter" class="author-avatar">
+              <div class="author-info">
+                <span class="name">Emily Carter</span>
+                <span class="stars">★★★★★</span>
+                <span class="location">Clayton, NC</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -194,7 +237,7 @@
         <div class="services-grid">
           <!-- 1. Residential Power Washing -->
           <div class="service-card-interactive">
-            <img src="./hero-home.jpg" alt="Residential Power Washing">
+            <img src="/images/house/apex-house-wash-1.jpg" alt="Residential Power Washing">
             <div class="service-overlay">
               <h3>Residential Washing</h3>
               <p>Complete exterior cleaning for your home. We restore the beauty of your property with safe and
@@ -205,7 +248,7 @@
 
           <!-- 2. House Washing -->
           <div class="service-card-interactive">
-            <img src="./service-house-washing.jpg" alt="House Washing">
+            <img src="/images/house/apex-softwash-3.jpg" alt="House Washing">
             <div class="service-overlay">
               <h3>House Washing</h3>
               <p>Safe soft washing technology to remove mold, algae, and dirt from your siding without damage. Perfect
@@ -216,7 +259,7 @@
 
           <!-- 3. Roof Washing -->
           <div class="service-card-interactive">
-            <img src="./service-roof.jpg" alt="Roof Washing">
+            <img src="/images/driveway/driveway-cleaning-1.jpg" alt="Roof Washing">
             <div class="service-overlay">
               <h3>Roof Washing</h3>
               <p>Extend the life of your roof by removing harmful moss, lichen, and black streaks with our specialized
@@ -227,7 +270,7 @@
 
           <!-- 4. Driveway & Sidewalk -->
           <div class="service-card-interactive">
-            <img src="./service-concrete.jpg" alt="Driveway Cleaning">
+            <img src="/images/driveway/driveway-cleaning-2.jpg" alt="Driveway Cleaning">
             <div class="service-overlay">
               <h3>Driveway & Sidewalk</h3>
               <p>High-pressure surface cleaning to brighten up driveways, walkways, and patios. Remove oil stains and
@@ -238,7 +281,7 @@
 
           <!-- 5. Deck, Patio & Porch -->
           <div class="service-card-interactive">
-            <img src="./service-deck.jpg" alt="Deck and Patio Cleaning">
+            <img src="/images/deck/deck-patio-cleaning-1.jpg" alt="Deck and Patio Cleaning">
             <div class="service-overlay">
               <h3>Deck & Patio</h3>
               <p>Restore your outdoor living spaces. We safely clean wood and composite decks, patios, and porches to
@@ -249,7 +292,7 @@
 
           <!-- 6. Fence Cleaning -->
           <div class="service-card-interactive">
-            <img src="./service-house-washing.jpg" alt="Fence Cleaning">
+            <img src="/images/fence/fence-cleaning-1.jpg" alt="Fence Cleaning">
             <div class="service-overlay">
               <h3>Fence Cleaning</h3>
               <p>Revitalize your wood or vinyl fence. We remove gray oxidation and organic growth to bring back the
@@ -260,7 +303,7 @@
 
           <!-- 7. Gutter Cleaning -->
           <div class="service-card-interactive">
-            <img src="./service-roof.jpg" alt="Gutter Cleaning">
+            <img src="/images/house/apex-house-wash-1.jpg" alt="Gutter Cleaning">
             <div class="service-overlay">
               <h3>Gutter Cleaning</h3>
               <p>Protect your home from water damage. We clear debris and ensure proper flow for your gutters and
@@ -271,7 +314,7 @@
 
           <!-- 8. Commercial Power Washing -->
           <div class="service-card-interactive">
-            <img src="./service-concrete.jpg" alt="Commercial Power Washing">
+            <img src="/images/driveway/driveway-cleaning-3.jpg" alt="Commercial Power Washing">
             <div class="service-overlay">
               <h3>Commercial Services</h3>
               <p>First impressions matter. We keep your storefronts, parking lots, and commercial buildings clean and
@@ -423,76 +466,6 @@
           <a href="./pressure-washing-willow-springs-nc/" class="area-tag">Willow Springs</a>
           <a href="./pressure-washing-apex-nc/" class="area-tag">Apex</a>
           <a href="./pressure-washing-wake-forest-nc/" class="area-tag">Wake Forest</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="testimonials" class="testimonials">
-      <div class="container">
-        <div class="section-header text-center">
-
-          <!-- Re-using the Google Bubble Look for Branding -->
-          <div style="display: flex; justify-content: center; margin-bottom: 2rem;">
-            <div class="info-bubble review-bubble" style="opacity: 1; animation: none;">
-              <div class="bubble-icon google-icon">
-                <span class="blue">G</span><span class="red">o</span><span class="yellow">o</span><span
-                  class="blue">g</span><span class="green">l</span><span class="red">e</span>
-              </div>
-              <div class="bubble-text" style="text-align: left;">
-                <span class="title">Rated 5/5 Stars</span>
-                <span class="subtitle">Based on 150+ Reviews</span>
-              </div>
-              <div class="stars-static" style="margin-left: 1rem;">
-                ★★★★★
-              </div>
-            </div>
-          </div>
-
-          <h2 class="section-title">HAPPY CUSTOMERS</h2>
-          <p class="section-desc">See what our neighbors are saying about our 5-star service.</p>
-        </div>
-
-        <div class="testimonials-grid">
-          <div class="testimonial-card">
-            <!-- Small Logo Watermark -->
-            <img src="./logo.png" alt="Green Eagle"
-              style="width: 40px; position: absolute; top: 20px; right: 20px; opacity: 0.2;">
-
-            <div class="quote-icon">“</div>
-            <p class="quote-text">Absolutely amazing service! My driveway looks brand new again. Highly recommended for
-              anyone needing exterior cleaning.</p>
-            <div class="author">
-              <span class="name">Sarah Jenkins</span>
-              <span class="stars">★★★★★</span>
-              <span style="font-size: 0.8rem; color: #888; display: block;">Raleigh, NC</span>
-            </div>
-          </div>
-
-          <div class="testimonial-card">
-            <img src="./logo.png" alt="Green Eagle"
-              style="width: 40px; position: absolute; top: 20px; right: 20px; opacity: 0.2;">
-            <div class="quote-icon">“</div>
-            <p class="quote-text">The team was professional, on time, and did a fantastic job on our vinyl siding. The
-              green mold is completely gone.</p>
-            <div class="author">
-              <span class="name">Mike Stevenson</span>
-              <span class="stars">★★★★★</span>
-              <span style="font-size: 0.8rem; color: #888; display: block;">Garner, NC</span>
-            </div>
-          </div>
-
-          <div class="testimonial-card">
-            <img src="./logo.png" alt="Green Eagle"
-              style="width: 40px; position: absolute; top: 20px; right: 20px; opacity: 0.2;">
-            <div class="quote-icon">“</div>
-            <p class="quote-text">Best pressure washing company in town. Fair pricing and excellent results. Will
-              definitely hire them again next year.</p>
-            <div class="author">
-              <span class="name">Emily Carter</span>
-              <span class="stars">★★★★★</span>
-              <span style="font-size: 0.8rem; color: #888; display: block;">Clayton, NC</span>
-            </div>
-          </div>
         </div>
       </div>
     </section>
